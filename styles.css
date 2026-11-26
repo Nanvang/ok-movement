@@ -21,7 +21,8 @@ img{display:block;max-width:100%}
 .main-nav a:hover,.text-link:hover{color:var(--red)}
 .main-nav .nav-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border:1px solid var(--navy);border-radius:3px;background:var(--navy);color:white;white-space:nowrap;transition:background .2s ease,border-color .2s ease,color .2s ease}
 .main-nav .nav-cta svg{flex:none}
-.main-nav .nav-cta:hover{color:white;background:var(--red);border-color:var(--red)}
+.main-nav .nav-cta:hover{color:white;background:var(--blue);border-color:var(--blue)}
+.main-nav .nav-cta:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .hero{height:min(740px,calc(100vh - 84px));min-height:630px;position:relative;overflow:hidden;background:var(--navy);color:white;isolation:isolate}
 .hero-photo{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:65% 39%;z-index:-3;filter:saturate(.86)}
 .hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(10,20,49,.96) 0%,rgba(10,20,49,.87) 37%,rgba(10,20,49,.43) 65%,rgba(10,20,49,.16) 100%),linear-gradient(0deg,rgba(10,17,38,.82),transparent 58%)}
@@ -44,6 +45,7 @@ img{display:block;max-width:100%}
 .button:hover{transform:translateY(-2px)}
 .button-red{background:var(--red);color:white;box-shadow:0 8px 24px rgba(217,39,60,.25)}
 .button-red:hover{background:#bf1f33}
+.button-red:focus-visible{outline:3px solid white;outline-offset:3px}
 .hero-note{font-size:13px;color:rgba(255,255,255,.57);margin:17px 0 0}
 .scroll-cue{position:absolute;left:50%;bottom:0;width:1px;height:45px;background:rgba(255,255,255,.35)}
 .scroll-cue span{display:block;width:5px;height:5px;background:var(--red);border-radius:50%;position:absolute;left:-2px;top:0;animation:scroll 1.2s .8s ease-out 1 both}
